@@ -1,0 +1,14 @@
+# Core pipeline deps. ProPainter has its own requirements.txt inside its
+# cloned repo (installed separately - see README.md) so it isn't duplicated here.
+
+opencv-python
+numpy
+pillow
+imageio
+imageio-ffmpeg
+scipy
+tqdm
+torch
+torchvision
+sam2
+huggingface_hub
